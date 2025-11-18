@@ -2,31 +2,33 @@
 
 ## Concept
 
-Summary
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+In this article you will find the definition of the Calculator app and some of its important functionalities and how to perform those operations.
 
-Detailed Overview
-In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
+Calculator app is a simple application used for basic arithmetic operations such as addition, subtraction, multiplication and division.It also provides complex operations as well. Calculator app is found in common digital devices such as mobile PCs, tablets etc.
 
-Example
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
+For example if you need to add two numbers press the first number then the plus sign (+) and the second number followed by a = sign.
 
 ## Task
 
-Summary
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+## How to perform addition
+
+This section discuss how to perform addition of two numbers using calculator app.
 
 Prerequisites
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+To perform this operation you will need a PC or mobile with calculator app Opened.
 
 Steps
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
 
-Result
-In this section provide information on the expected result, once the user performs the steps of the task.
+1. Enter the first number
+2. Click the addition sign or plus sign (+)
+3. Enter the Second number
+4. Click on the equal to sign =.
+
+The result will be displayed on the screen
 
 Example
-In this section example on performing the steps to achieve the expected result.
+
+2 + 3 = 5
 
 ## Reference
 Summary
