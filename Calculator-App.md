@@ -20,6 +20,7 @@ To perform this operation you will need a PC or mobile with calculator app Opene
 Steps
 
 1. Enter the first number
+   ! [Calculator image 1](https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%200.png)
 2. Click the addition sign or plus sign (+)
 3. Enter the Second number
 4. Click on the equal to sign =.
