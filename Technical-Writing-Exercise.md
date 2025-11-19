@@ -1,0 +1,1 @@
+![Calculator image 1](https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%200.png)
