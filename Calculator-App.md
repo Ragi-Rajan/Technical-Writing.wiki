@@ -2,7 +2,13 @@
 
 This section discusses how to use the Calculator app and some of its important features, and how to perform those operations.
 
-The Calculator is a simple application used for basic arithmetic operations such as addition, subtraction, multiplication, and division. It also provides features for complex mathematical calculations. In this section, we are only discussing basic calculations. The Calculator app is found in common digital devices such as mobile PCs, tablets, etc.
+The Calculator is a simple application used for basic arithmetic operations such as 
+1. Addition
+2. Subtraction
+3. Multiplication
+4. Division  
+
+It also provides features for complex mathematical calculations. In this section, we are only discussing basic calculations. The Calculator app is found in common digital devices such as mobile PCs, tablets, etc.
 
 The calculator app works like a traditional calculator. For example, if you need to add two numbers, press the first number, then the plus sign (+), and the second number, followed by an equal to (=) sign.
 
