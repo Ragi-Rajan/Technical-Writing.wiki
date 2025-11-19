@@ -19,14 +19,16 @@ To perform this operation you will need a PC or mobile with calculator app Opene
 
 Steps
 
-1. Enter the first number
-   
-<img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%200.png" alt="Alt Text" width="240" height="400">
-
-   
-2. Click the addition sign or plus sign (+)
-3. Enter the Second number
-4. Click on the equal to sign =.
+1. Open your calculator app
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%200.png" alt="Alt Text" width="240" height="400">   
+2. Enter the first number
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%201.png" alt="Alt Text" width="240" height="400">     
+3. Click the addition sign or plus sign (+)
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%202.png" alt="Alt Text" width="240" height="400">
+4. Enter the Second number
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%203.png" alt="Alt Text" width="240" height="400">
+5. Click on the equal to sign =
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%204.png" alt="Alt Text" width="240" height="400">
 
 The result will be displayed on the screen
 
