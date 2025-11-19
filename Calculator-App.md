@@ -1,5 +1,12 @@
 # Calculator App
 
+## Table to Content
+1. [Introduction](#introduction)
+2. [How to perform Addition](#how-to-perform-addition)
+3. [Example](#example)
+
+## Introduction
+
 This section discusses how to use the Calculator app and some of its important features, and how to perform those operations.
 
 The Calculator is a simple application used for basic arithmetic operations such as 
@@ -10,9 +17,9 @@ The Calculator is a simple application used for basic arithmetic operations such
 
 It also provides features for complex mathematical calculations. In this section, we are only discussing basic calculations. The Calculator app is found in common digital devices such as mobile PCs, tablets, etc.
 
-The calculator app works like a traditional calculator. For example, if you need to add two numbers, press the first number, then the plus sign (+), and the second number, followed by an equal to (=) sign.
+The Calculator app works like a traditional calculator, but on digital devices. For example, if you need to add two numbers, press the first number, then the plus sign (+), and the second number, followed by an equal to (=) sign to get the result.
 
-## How to perform addition
+## How to perform Addition
 
 This section discusses how to perform the addition of two numbers using the calculator app.
 
@@ -40,13 +47,12 @@ Steps
 
 The result will be displayed on the screen
 
-Example
+## Example
 
 When you enter two numbers, 2 and 3, the result will be 5.
 
 2 + 3 = 5
 
-Summary
-In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
+## Summary
 
-Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information.
+This section discusses how to perform basic calculations on a calculator app. Now you can simply add or subtract using your mobile wherever you are.
