@@ -1,42 +1,45 @@
 # Calculator App
 
-## Concept
+This section discusses how to use the Calculator app and some of its important features, and how to perform those operations.
 
-In this article you will find the definition of the Calculator app and some of its important functionalities and how to perform those operations.
+The Calculator is a simple application used for basic arithmetic operations such as addition, subtraction, multiplication, and division. It also provides features for complex mathematical calculations. In this section, we are only discussing basic calculations. The Calculator app is found in common digital devices such as mobile PCs, tablets, etc.
 
-Calculator app is a simple application used for basic arithmetic operations such as addition, subtraction, multiplication and division.It also provides complex operations as well. Calculator app is found in common digital devices such as mobile PCs, tablets etc.
-
-For example if you need to add two numbers press the first number then the plus sign (+) and the second number followed by a = sign.
-
-## Task
+The calculator app works like a traditional calculator. For example, if you need to add two numbers, press the first number, then the plus sign (+), and the second number, followed by an equal to (=) sign.
 
 ## How to perform addition
 
-This section discuss how to perform addition of two numbers using calculator app.
+This section discusses how to perform the addition of two numbers using the calculator app.
 
 Prerequisites
-To perform this operation you will need a PC or mobile with calculator app Opened.
+
+Open the calculator app on your PC or mobile to perform this operation.
 
 Steps
+ 
+1. Enter the first number  
+ 
+   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%201.png" alt="Alt Text" width="240" height="400">
+     
+2. Click the addition sign or plus sign (+)  
 
-1. Open your calculator app
-   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%200.png" alt="Alt Text" width="240" height="400">   
-2. Enter the first number
-   <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%201.png" alt="Alt Text" width="240" height="400">     
-3. Click the addition sign or plus sign (+)
    <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%202.png" alt="Alt Text" width="240" height="400">
-4. Enter the Second number
+
+3. Enter the Second number  
+
    <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%203.png" alt="Alt Text" width="240" height="400">
-5. Click on the equal to sign =
+
+4. Click on the equal to sign (=)  
+
    <img src="https://github.com/Ragi-Rajan/Technical-Writing/blob/main/Cal%204.png" alt="Alt Text" width="240" height="400">
 
 The result will be displayed on the screen
 
 Example
 
+When you enter two numbers, 2 and 3, the result will be 5.
+
 2 + 3 = 5
 
-## Reference
 Summary
 In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
 
